@@ -1,5 +1,5 @@
 # renovate: datasource=github-tags depName=GrapheneOS/hardened_malloc versioning=regex:^(?<major>\d{10})$
-%global tag 2026120600
+%global tag 2026121000
 %global commit d84693b1e0cf48f1308d672da9824205a967d97b
 
 Name:           hardened_malloc
